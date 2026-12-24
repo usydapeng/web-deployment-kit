@@ -5,7 +5,7 @@ services:
       BACKEND_URL: http://backend:8000
       ORIGIN: ${ORIGIN:-http://localhost:${WEB_PORT:-3000}}
     ports:
-      - "127.0.0.1:${WEB_PORT:-3000}:3000"
+      - "${WEB_PORT:-3000}:3000"
     depends_on:
       backend:
         condition: service_healthy
